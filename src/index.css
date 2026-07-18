@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Raleway:wght@400;500;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Raleway', sans-serif;
+  background: #fff;
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Bootstrap row override for full bleed sections */
+.container { max-width: 1200px; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f7f9fc; }
+::-webkit-scrollbar-thumb { background: #0a2463; border-radius: 3px; }
+
+/* Selection */
+::selection { background: #0a2463; color: #fff; }
+
+/* Remove default button outline */
+button:focus { outline: none; }
+
+/* Smooth page transitions */
+main > div { animation: pageFadeIn 0.4s ease; }
+@keyframes pageFadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

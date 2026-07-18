@@ -1,0 +1,200 @@
+.apropos-page { padding-top: 72px; }
+
+.ap-animate {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s cubic-bezier(.4,0,.2,1), transform 0.7s cubic-bezier(.4,0,.2,1);
+}
+.ap-animate.in-view { opacity: 1; transform: translateY(0); }
+
+/* BANNER */
+.ap-banner {
+  position: relative;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  background: url('https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?w=1600&q=80') center/cover no-repeat;
+  overflow: hidden;
+}
+.ap-banner-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(120deg, rgba(10,36,99,0.88) 0%, rgba(10,36,99,0.6) 100%);
+}
+.ap-banner-content { position: relative; z-index: 2; padding: 0 24px; text-align: center; width: 100%; }
+.ap-breadcrumb { font-family: 'Raleway', sans-serif; font-size: 0.78rem; color: rgba(255,255,255,0.6); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
+.ap-banner-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 12px;
+  animation: fadeDown 0.8s ease both;
+}
+.ap-banner-sub {
+  font-family: 'Raleway', sans-serif;
+  color: rgba(255,255,255,0.75);
+  font-size: 1.1rem;
+  animation: fadeDown 0.9s 0.1s ease both;
+}
+@keyframes fadeDown { from{opacity:0;transform:translateY(-20px)} to{opacity:1;transform:translateY(0)} }
+
+/* HISTORY */
+.ap-history { padding: 90px 0; background: #fff; }
+.ap-label {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #d62828;
+  margin-bottom: 10px;
+}
+.ap-label.white-label { color: #f5c842; }
+.ap-section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.7rem, 3.5vw, 2.6rem);
+  font-weight: 900;
+  color: #0a2463;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+.ap-text { font-family: 'Raleway', sans-serif; color: #5a6480; font-size: 0.97rem; line-height: 1.8; margin-bottom: 16px; }
+.ap-img-card { position: relative; border-radius: 18px; overflow: hidden; box-shadow: 0 16px 56px rgba(10,36,99,0.18); }
+.ap-history-img { width: 100%; height: 380px; object-fit: cover; display: block; }
+.ap-img-badge {
+  position: absolute; bottom: 24px; right: 24px;
+  background: linear-gradient(135deg, #d62828, #f5392f);
+  color: #fff;
+  border-radius: 14px;
+  padding: 16px 22px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(214,40,40,0.4);
+}
+.ap-img-badge-num { display: block; font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; }
+.ap-img-badge-txt { font-family: 'Raleway', sans-serif; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.9; }
+
+/* MILESTONES */
+.ap-milestones { padding: 80px 0; background: #f7f9fc; }
+.ap-timeline { position: relative; margin-top: 48px; padding-bottom: 20px; }
+.ap-timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, #0a2463, #d62828);
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+.ap-timeline-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+.ap-timeline-item.left { flex-direction: row; }
+.ap-timeline-item.right { flex-direction: row-reverse; }
+.ap-timeline-year {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #0a2463;
+  width: calc(50% - 40px);
+  text-align: right;
+  padding-right: 32px;
+  flex-shrink: 0;
+}
+.ap-timeline-item.right .ap-timeline-year { text-align: left; padding-right: 0; padding-left: 32px; }
+.ap-timeline-dot {
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: #d62828;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 3px #d62828;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.ap-timeline-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 20px rgba(10,36,99,0.08);
+  border: 1px solid #e8edf4;
+  width: calc(50% - 40px);
+  margin-left: 32px;
+  flex-shrink: 0;
+}
+.ap-timeline-item.right .ap-timeline-card { margin-left: 0; margin-right: 32px; }
+.ap-timeline-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: #0a2463; margin-bottom: 6px; }
+.ap-timeline-desc { font-family: 'Raleway', sans-serif; font-size: 0.88rem; color: #6b7a99; margin: 0; line-height: 1.65; }
+
+@media (max-width: 700px) {
+  .ap-timeline-line { left: 20px; }
+  .ap-timeline-item, .ap-timeline-item.right { flex-direction: row !important; }
+  .ap-timeline-year { display: none; }
+  .ap-timeline-dot { margin-left: 11px; flex-shrink: 0; }
+  .ap-timeline-card { width: auto; margin-left: 20px !important; margin-right: 0 !important; }
+}
+
+/* WHY */
+.ap-why { padding: 80px 0; background: #fff; }
+.ap-why-card {
+  background: #f7f9fc;
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  border: 1px solid #e8edf4;
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  height: 100%;
+}
+.ap-why-card:hover { transform: translateY(-6px); box-shadow: 0 12px 36px rgba(10,36,99,0.12); background: #fff; }
+.ap-why-icon { font-size: 2.2rem; margin-bottom: 10px; }
+.ap-why-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: #0a2463; margin-bottom: 4px; }
+.ap-why-label { font-family: 'Raleway', sans-serif; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #d62828; margin-bottom: 10px; }
+.ap-why-desc { font-family: 'Raleway', sans-serif; font-size: 0.88rem; color: #6b7a99; line-height: 1.65; margin: 0; }
+
+/* TEAM */
+.ap-team { padding: 80px 0; background: #f7f9fc; }
+.ap-team-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 36px 24px;
+  text-align: center;
+  box-shadow: 0 4px 24px rgba(10,36,99,0.07);
+  border: 1px solid #e8edf4;
+  transition: transform 0.3s, box-shadow 0.3s;
+  height: 100%;
+}
+.ap-team-card:hover { transform: translateY(-8px); box-shadow: 0 16px 40px rgba(10,36,99,0.14); }
+.ap-team-avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #fff;
+}
+.ap-team-name { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; color: #0a2463; margin-bottom: 6px; }
+.ap-team-role { font-family: 'Raleway', sans-serif; font-size: 0.82rem; color: #d62828; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0; }
+
+/* TESTIMONIALS */
+.ap-testimonials {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #0a2463 0%, #1e4fc2 100%);
+}
+.ap-testi-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 30px 26px;
+  backdrop-filter: blur(8px);
+  height: 100%;
+  transition: background 0.3s, transform 0.3s;
+}
+.ap-testi-card:hover { background: rgba(255,255,255,0.14); transform: translateY(-6px); }
+.ap-testi-stars { color: #f5c842; font-size: 1.1rem; margin-bottom: 12px; letter-spacing: 2px; }
+.ap-testi-text { font-family: 'Raleway', sans-serif; color: rgba(255,255,255,0.85); font-size: 0.95rem; line-height: 1.75; font-style: italic; margin-bottom: 18px; }
+.ap-testi-name { font-family: 'Raleway', sans-serif; font-weight: 800; font-size: 0.88rem; color: #f5c842; }

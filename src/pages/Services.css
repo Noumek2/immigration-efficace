@@ -1,0 +1,57 @@
+.services-page { padding-top: 72px; }
+
+.sv-animate { opacity:0; transform:translateY(30px); transition: opacity 0.7s cubic-bezier(.4,0,.2,1), transform 0.7s cubic-bezier(.4,0,.2,1); }
+.sv-animate.sv-in { opacity:1; transform:translateY(0); }
+
+.sv-banner {
+  position: relative; height: 300px; display: flex; align-items: center;
+  background: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80') center/cover no-repeat;
+}
+.sv-banner-overlay { position:absolute;inset:0; background:linear-gradient(120deg,rgba(10,36,99,.88),rgba(214,40,40,.4)); }
+.sv-banner-content { position:relative;z-index:2;padding:0 24px;text-align:center;width:100%; }
+.sv-breadcrumb { font-family:'Raleway',sans-serif;font-size:.78rem;color:rgba(255,255,255,.6);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px; }
+.sv-banner-title { font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.5rem);font-weight:900;color:#fff;margin-bottom:12px; animation:fadeDown .8s both; }
+.sv-banner-sub { font-family:'Raleway',sans-serif;color:rgba(255,255,255,.75);font-size:1.1rem; animation:fadeDown .9s .1s both; }
+@keyframes fadeDown { from{opacity:0;transform:translateY(-20px)} to{opacity:1;transform:translateY(0)} }
+
+.sv-label { font-family:'Raleway',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#d62828;margin-bottom:10px; }
+.sv-section-title { font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:900;color:#0a2463;margin-bottom:16px; }
+
+.sv-intro { padding:70px 0 30px; background:#fff; }
+.sv-intro-text { font-family:'Raleway',sans-serif;color:#6b7a99;font-size:1.05rem;line-height:1.75;max-width:640px;margin:0 auto; }
+
+.sv-grid-section { padding:30px 0 80px; background:#fff; }
+.sv-card {
+  background:#f7f9fc;border-radius:18px;padding:32px 26px;border:1px solid #e8edf4;
+  transition:transform .3s,box-shadow .3s,background .3s;height:100%;display:flex;flex-direction:column;
+}
+.sv-card:hover { transform:translateY(-8px);box-shadow:0 16px 48px rgba(10,36,99,.14);background:#fff; }
+.sv-card-icon { font-size:2.6rem;margin-bottom:16px; }
+.sv-card-title { font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:800;color:#0a2463;margin-bottom:10px; }
+.sv-card-desc { font-family:'Raleway',sans-serif;color:#6b7a99;font-size:.9rem;line-height:1.7;margin-bottom:18px; }
+.sv-features { list-style:none;padding:0;margin:0 0 24px;flex:1; }
+.sv-features li { font-family:'Raleway',sans-serif;font-size:.88rem;color:#3a3f5c;padding:5px 0;display:flex;align-items:center;gap:8px; }
+.sv-check { color:#0a2463;font-weight:900;font-size:.9rem; }
+.sv-btn {
+  background:linear-gradient(135deg,#0a2463,#1e4fc2);color:#fff;border:none;border-radius:8px;
+  padding:12px 20px;font-family:'Raleway',sans-serif;font-weight:700;font-size:.85rem;
+  cursor:pointer;transition:transform .2s,box-shadow .2s;margin-top:auto;
+}
+.sv-btn:hover { transform:translateY(-2px);box-shadow:0 6px 20px rgba(10,36,99,.35); }
+
+.sv-process { padding:80px 0;background:linear-gradient(135deg,#0a2463,#1e4fc2); }
+.sv-step { background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:32px 24px;text-align:center;backdrop-filter:blur(8px);height:100%;transition:background .3s,transform .3s; }
+.sv-step:hover { background:rgba(255,255,255,.13);transform:translateY(-6px); }
+.sv-step-num { font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:#f5c842;line-height:1;margin-bottom:14px; }
+.sv-step-title { font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:10px; }
+.sv-step-desc { font-family:'Raleway',sans-serif;color:rgba(255,255,255,.75);font-size:.9rem;line-height:1.7;margin:0; }
+
+.sv-cta { padding:90px 0;background:linear-gradient(120deg,#d62828,#f5392f); }
+.sv-cta-title { font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:#fff;margin-bottom:14px; }
+.sv-cta-sub { font-family:'Raleway',sans-serif;color:rgba(255,255,255,.85);font-size:1.05rem;margin-bottom:32px; }
+.sv-cta-btn {
+  background:#fff;color:#d62828;border:none;border-radius:8px;padding:14px 36px;
+  font-family:'Raleway',sans-serif;font-weight:800;font-size:.95rem;cursor:pointer;
+  transition:transform .2s,box-shadow .2s;box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+.sv-cta-btn:hover { transform:translateY(-3px);box-shadow:0 8px 32px rgba(0,0,0,.22); }

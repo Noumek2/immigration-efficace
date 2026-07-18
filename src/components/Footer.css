@@ -1,0 +1,72 @@
+.footer { background: #0a1628; color: #fff; }
+
+.footer-top { padding: 70px 0 50px; }
+
+.footer-logo-block { margin-bottom: 4px; }
+.footer-logo-lib { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.6rem; color: #fff; }
+.footer-logo-service { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.6rem; color: #d62828; }
+.footer-tagline-full { font-family: 'Raleway', sans-serif; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 16px; }
+.footer-about { font-family: 'Raleway', sans-serif; font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.75; margin-bottom: 18px; }
+.footer-tiktok {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: #fff;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.footer-tiktok:hover { background: rgba(255,255,255,0.15); color: #fff; }
+
+.footer-heading {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f5c842;
+  margin-bottom: 18px;
+}
+.footer-links { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 9px; }
+.footer-link-btn {
+  background: none; border: none; color: rgba(255,255,255,0.6);
+  font-family: 'Raleway', sans-serif; font-size: 0.88rem;
+  cursor: pointer; padding: 0; text-align: left;
+  transition: color 0.2s;
+}
+.footer-link-btn:hover { color: #fff; }
+
+.footer-contact-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 22px; }
+.footer-contact-item { display: flex; align-items: center; gap: 10px; }
+.footer-contact-link { font-family: 'Raleway', sans-serif; font-size: 0.88rem; color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s; }
+.footer-contact-link:hover { color: #f5c842; }
+.footer-contact-txt { font-family: 'Raleway', sans-serif; font-size: 0.88rem; color: rgba(255,255,255,0.6); }
+.footer-cta {
+  background: linear-gradient(135deg, #d62828, #f5392f);
+  color: #fff; border: none; border-radius: 8px;
+  padding: 11px 22px;
+  font-family: 'Raleway', sans-serif; font-weight: 700; font-size: 0.85rem;
+  cursor: pointer; transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+.footer-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(214,40,40,0.4); }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 20px 0;
+}
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+}
+.footer-bottom-right { color: rgba(255,255,255,0.5); }
